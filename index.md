@@ -18,11 +18,13 @@ Work in progress.
 _Abstract_: The environmental costs and economic benefits of industrial development are distributed unevenly within host communities. I argue that gender differences in landholding and access to new economic opportunities shape the expected costs and benefits of extractive industrial development, generating differences in men’s and women’s preferences over investment and the forms of compensation they seek. Drawing on a novel dataset of over 15,000 environmental public hearing minutes in India (2014–2026), I compare men’s and women’s expressed positions toward proposed investments and demands for compensation within the same hearings. This project contributes to our understanding of who shapes compensation in communities most vulnerable to climate change and the disruptions of the energy transition.
 
 **An Instrumental Choice: The Political Economy of Carbon Pricing**.
-With Jeffry Frieden and Robert Stavins
+Work in progress, with Jeffry Frieden and Robert Stavins.
 
 **Targeting the Transition: Pork, Path Dependence, and the Political Economy of Green Industrial Policy**. 
-With Johnathan Guy
+Work in progress, with Johnathan Guy.
 
+**Hunting for Goodwill: Corporate Social Responsibility and Public Goods Provision**.
+Work in progress. 
 
 ## Teaching
 
