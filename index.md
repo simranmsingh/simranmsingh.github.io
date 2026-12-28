@@ -3,7 +3,7 @@ layout: default
 title:
 ---
 
-Welcome to my website. I am a fifth-year PhD candidate in the Department of Political Science at Columbia University. I study international political economy, with a focus on how global transformations, including climate change, reshape firms’ relationships with governments and the communities in which they operate. I am particularly interested in understanding the local distributional effects of economic and industrial development, and in examining the channels through which repositioned groups make compensatory claims on the state and/or firms.
+Welcome to my website. I am a fifth-year PhD candidate in the Department of Political Science at Columbia University, and study international political economy. My research focuses on how global transformations, like climate change, reshape firms’ relationships with governments and the communities in which they operate. My dissertation examines how the local distributional consequences of industrial development shape the demands communities make on firms and the state.
 
 In 2025-26, I served as the Political Science Department's [Lead Teaching Fellow](https://ctl.columbia.edu/graduate-instructors/opportunities-for-graduate-students/lead-teaching-fellows/), in collaboration with Columbia's Center for Teaching and Learning. 
 
